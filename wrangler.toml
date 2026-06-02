@@ -1,0 +1,24 @@
+name = "otomoto-api"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "otomoto"
+database_id = "2d4f3ee0-ac57-4549-99f3-c607d3f0e97f"
+
+[vars]
+BOT_USERNAME = "myotomoto_bot"
+
+# Schedule: daily at 2 AM UTC (9 AM WIB)
+[triggers]
+crons = ["0 2 * * *"]
+
+# Static assets
+[site]
+bucket = "./public"
+
+# Custom domain
+routes = [
+  { pattern = "otomoto.dik.my.id/*", zone_name = "dik.my.id" }
+]

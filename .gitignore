@@ -1,0 +1,15 @@
+node_modules/
+.wrangler/
+.dev.vars
+dist/
+.cache/
+*.log
+.env
+.cf_token
+.jwt_secret
+*.py
+*.sh
+SCHEMA.md
+public/
+src/auth.js
+src/telegram.js
