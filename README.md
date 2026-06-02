@@ -4,7 +4,7 @@
 
 Built with **Cloudflare Workers + D1** (serverless, zero cost).
 
-🔗 **Live:** [otomoto.dik.my.id](https://otomoto.dik.my.id)
+🔗 **Demo:** [otomoto.dik.my.id](https://otomoto.dik.my.id)
 
 ---
 
